@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Storage (runtime files)
+backend/storage/
+!backend/storage/.gitkeep
+
+# AI models directory
+/models/
+!/models/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp / test files
+*.log
+*.tmp
+_test_*.wav
+_test_*.py
+_*.whl
+
+# Claude Code (exclude plans and local settings)
+.claude/settings.local.json
+.claude/plans/
+.memory/
+.omc/
+*.jsonl
+
+# PyTorch wheels
+torch*.whl
+_cosy*
+_fish*
+_tts*
+_start*

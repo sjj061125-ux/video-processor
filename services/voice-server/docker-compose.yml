@@ -1,0 +1,20 @@
+services:
+  fish-speech:
+    build: .
+    container_name: fish-speech-tts
+    ports:
+      - "8085:8085"
+    volumes:
+      - ../../models/fish-speech-1.5:/data/checkpoints
+      - ./voices:/data/voices
+    environment:
+      - CHECKPOINT_PATH=/data/checkpoints
+      - DEVICE=cuda
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped
